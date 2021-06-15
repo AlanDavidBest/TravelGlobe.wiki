@@ -10,6 +10,8 @@ Team members (alpha order)
 ## The idea (In a nutshell)
 Wouldn't it be fun to play and interact with a model earth to find out about holiday destinations :)
 
+Available at http://AlanDavidBest.github.io/TravelGlobe
+
 ## Timeline
 **Day 0 (Friday kick off)**
 - Getting to know you

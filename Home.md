@@ -4,7 +4,7 @@ Team members (alpha order)
 - Alan Best (Bigmouth)
 - Josh Crowe (Cartographer)
 - Karam Kabbara (??)
-- Joe Pilling (The Mole)
+- Joe Pilling (The Spy)
 - Sam Welek (??)
 
 ## The idea (In a nutshell)

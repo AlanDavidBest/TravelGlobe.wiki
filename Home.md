@@ -3,7 +3,7 @@
 Team members (alpha order)
 - Alan Best (Bigmouth)
 - Josh Crowe (Cartographer)
-- Karam Kabbara (??)
+- Karam Kabbara (The Manager)
 - Joe Pilling (The Spy)
 - Sam Welek (??)
 

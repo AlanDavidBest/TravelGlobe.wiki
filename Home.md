@@ -34,4 +34,8 @@ Available at http://AlanDavidBest.github.io/TravelGlobe
 
 **Day 3**
 - Anticipate a painful merge, will we meet in the middle or is it swords at dawn ^^
+- Merge complete. Josh won the fight at dawn
+- Added auto deploy thanks to Sam & Karam
+- Karam & Josh focusing on making the card resemble point-specific information.
+- Alan & Sam focusing on fixing the random images in search, then will be focusing on added beach results and then holiday deal cards given time.
 

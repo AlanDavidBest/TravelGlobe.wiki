@@ -5,7 +5,7 @@ Team members (alpha order)
 - Josh Crowe (Cartographer)
 - Karam Kabbara (The Manager)
 - Joe Pilling (The Spy)
-- Sam Welek (??)
+- Sam Welek (The Developer)
 
 ## The idea (In a nutshell)
 Wouldn't it be fun to play and interact with a model earth to find out about holiday destinations :)

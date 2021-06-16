@@ -22,7 +22,7 @@ Available at http://AlanDavidBest.github.io/TravelGlobe
 
 **Day 1**
 - Wow everything is new again
-- Cartesian Madness :)
+- Cartesian Madness - josh has aged at least a few years and has decided against ever working on maps again
 - Turning countries into Polygons
 
 **Day 2**

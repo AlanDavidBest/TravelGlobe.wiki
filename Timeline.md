@@ -41,5 +41,6 @@ Available at http://AlanDavidBest.github.io/TravelGlobe
 
 **Day 4**
 - Al won the prize for the earliest update of the day >.<
+- Sam, Josh & Karam then had to fix everything that Al's early update merge broke :P
 - Sam & Josh added beaches alongside landmarks
-- Karam gave the app some TLC & polish with some CSS tweaks alongside adding a "Holiday Deals" slide to the information cards
+- Karam did some TLC & polish with some CSS alongside adding a "Holiday Deals" slide to the information cards

@@ -39,3 +39,5 @@ Available at http://AlanDavidBest.github.io/TravelGlobe
 - Karam & Josh focusing on making the card resemble point-specific information.
 - Alan & Sam focusing on fixing the random images in search, then will be focusing on added beach results and then holiday deal cards given time.
 
+**Day 4**
+- Al won the prize for the earliest update of the day >.<

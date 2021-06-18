@@ -1,11 +1,15 @@
 Working with a 3D view benefits from some background knowledge on how the technology works.
 
+## TL;DR
+
+
 ## What the hell is Cartesian anyway:
 In mathematics Cartesian is a very simple idea. It describes a system based upon measurements on a plane along two axis. Each axis has the same units of measure and is uniform (i.e. if you draw a grid at each unit increment on both axis it production an infinite plane of squares that are all exactly the same size).
 
 This is then extended to Cartesian geometry where the same concept is now applied in three dimensions. In this case if we drew a grid at each unit increment on the three axes the space is filled with uniform cubes.
 
 Before looking at why Cartesians frustrated both Josh and Karam I will go over some basic concepts used in 3D software.
+
 
 ## Basic 3D 
 ![](https://www.xojo3d.com/images/projection.png)
@@ -27,12 +31,6 @@ Before looking at why Cartesians frustrated both Josh and Karam I will go over s
 [^RayTracing] The most common technique is called Raytracing. For each pixel in the 2D plane (viewport) the engine generates a [^Ray-cast]  perpendicular to the viewport and "fires" it into the scene. Once the Ray-cast is complete it uses the collected information to calculate the colour and intensity of the pixel.
 
 [^Ray-cast] Using a starting point on or in-front of the viewport a ray is generated and fired into the scene. It follows the path of this ray until it collides with an object in the scene. Depending on the type of Ray-cast it could return information about this collision or continue with the Ray-cast. If it is continuing with the cast it calculates the deflection and projects the ray in the new direction. This continues until it reaches a predefined length or it reaches a light source. At which point the information about all collisions and the light source is returned.
-
-## Ok but where is the confusion with Cartesians ?
-The software we have used contains Cartesian2 and Cartesian3 points. When you interact with the viewport, mouse interaction for example, it returns a Cartesian2 containing the x,y of the point on screen. We cannot use that information directly to determine which point on the globe (a Cartesian3 value) the user was clicking on. There is no simple conversion from a Cartesian2 to a Cartesian3 for the scenario. Instead we have to generate a Ray-cast and work out what point on the sphere was hit (if any). This then gives us the Cartesian3 point on the sphere that
-the users has interacted with.
-
-We now have an additional problem that the Cartesian3 is actually the representation of the Vector3 of the intercepted object. Luckily for us the Resium software automatically converts this from the Vector3 to the lat/long of the point on the globe.
 
 
 References:

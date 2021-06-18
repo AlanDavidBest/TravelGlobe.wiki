@@ -18,8 +18,7 @@ the users has interacted with.
 
 We now have an additional problem that the Cartesian3 is actually the point on the intercepted object. Luckily for us the Resium software automatically converts this from the Vector3 to the lat/long of the point on the globe.
 
-[^Cartesian2] Contains X,Y values that represent a point on a 2D plane
-
+[^Cartesian2] Contains X,Y values that represent a point on a 2D plane <br>
 [^Cartesian2] Contains X,Y, Z values that represent a point on a 3D plane
 
 References:

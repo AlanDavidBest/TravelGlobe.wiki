@@ -17,3 +17,7 @@ Instead we have to generate a Ray-cast and work out what point on the sphere was
 the users has interacted with.
 
 We now have an additional problem that the Cartesian3 is actually the representation of the Vector3 of the intercepted object. Luckily for us the Resium software automatically converts this from the Vector3 to the lat/long of the point on the globe.
+
+
+References:
+- *Latitude, Longitude and Coordinate System Grids* https://gisgeography.com/latitude-longitude-coordinates/

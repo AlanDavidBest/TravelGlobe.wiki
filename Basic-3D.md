@@ -1,6 +1,4 @@
 
-## Basic 3D 
-
 ![](https://www.xojo3d.com/images/projection.png)
 
 | Type | Description |

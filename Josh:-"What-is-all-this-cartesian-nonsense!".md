@@ -1,7 +1,7 @@
 Working with a 3D view benefits from some background knowledge on how the technology works.
 
 ## TL;DR
-
+The team confused screen x,y with globe lat/long.
 
 ## What is Cartesian anyway:
 In mathematics Cartesian is a very simple idea. It describes a system based upon measurements on a plane along two axis. Each axis has the same units of measure and is uniform (i.e. if you draw a grid at each unit increment on both axis it production an infinite plane of squares that are all exactly the same size).
